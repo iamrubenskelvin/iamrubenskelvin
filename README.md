@@ -46,8 +46,12 @@ Olá! Sou **Rubens Marques**, desenvolvedor Front-End com foco Full-Stack. Gosto
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=iamrubenskelvin&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamrubenskelvin&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://streak-stats.demolab.com?user=iamrubenskelvin&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamrubenskelvin&theme=tokyonight" alt="GitHub Stats" />
+</div>
+
+<div align="center">
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iamrubenskelvin&theme=tokyonight" alt="Top Languages" />
 </div>
 
 ---
